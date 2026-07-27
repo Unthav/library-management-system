@@ -5,7 +5,7 @@ $dbHost = "127.0.0.1";
 $dbUser = "root";
 $dbPass = "";
 $dbName = "library_db";
-$dbPort = 3307;
+$dbPort = 3306;
 
 // Enable MySQL exceptions
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
