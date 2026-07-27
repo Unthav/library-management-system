@@ -3,7 +3,7 @@
 // Database Configuration
 $dbHost = "127.0.0.1";
 $dbUser = "root";
-$dbPass = "bishal123";
+$dbPass = "";
 $dbName = "library_db";
 $dbPort = 3307;
 
