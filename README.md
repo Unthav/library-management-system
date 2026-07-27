@@ -8,7 +8,7 @@ borrow/return records.
 ## Tech stack
 
 - PHP (mysqli extension)
-- MySQL / MariaDB
+- MySQL
 - Bootstrap 5 (via CDN) for styling
 
 ## Project structure
